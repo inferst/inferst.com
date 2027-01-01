@@ -1,6 +1,7 @@
 import Face from "@/components/Face";
 import Project from "@/components/Project";
 import Report from "@/components/Report";
+import SimpleAnalyticsBadge from "@/components/SimpleAnalyticsBadge";
 import ThemeChanger from "@/components/ThemeChanger";
 
 export default function Home() {
@@ -78,8 +79,11 @@ export default function Home() {
             </p>
           </section>
         </main>
-        <footer className="flex items-center justify-center my-16">
-          <ThemeChanger />
+        <footer className="flex flex-col items-center justify-center gap-6 my-16">
+          <div className="size-6">
+            <ThemeChanger />
+          </div>
+          <SimpleAnalyticsBadge />
         </footer>
       </div>
     </div>
